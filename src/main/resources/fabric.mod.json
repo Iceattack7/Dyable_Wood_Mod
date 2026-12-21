@@ -9,7 +9,7 @@
 	],
 	"contact": {
 		"homepage": "https://iceattack.net/",
-		"sources": ""
+		"sources": "https://github.com/Iceattack7/Dyable_Wood_Mod"
 	},
 	"license": "MIT-License",
 	"icon": "assets/dyablewoodmod/icon.png",
@@ -27,7 +27,7 @@
 	],
 	"depends": {
 		"fabricloader": ">=0.20.1",
-		"minecraft": "~26.4",
+		"minecraft": "~26.4.1",
 		"java": ">=25",
 		"fabric-api": "*"
 	}
